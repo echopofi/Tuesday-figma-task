@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="./output.css" rel="stylesheet">
+        <title>task-dashboard</title>
+    </head>
+
+<body class="bg-black">
+    <!-- nav-bar -->
+    <div class="bg-[#202020] flex justify-between container mx-auto ">
+        <div>
+            <div class="mt-9 ml-5 flex items-center gap-2">
+                <img src="assets/blue-elipse.png" alt="blue-elipse">
+                <p class="text-white">HMS</p>
+            </div>
+        </div>
+        <div class="text-[#B0B0B0] flex items-center gap-5 ">
+            <button class="flex gap-1">
+                <img src="assets/dashboard.png" alt="dashboard">
+                <p>Dashboard</p>
+            </button>
+            <button class="flex gap-1">
+                <img src="assets/rooms.png" alt="rooms">
+                <p>Rooms</p>
+            </button>
+            <button class="flex gap-1">
+                <img src="assets/attendance.png" alt="attendance">
+                <p>Attendance</p>
+            </button>
+            <button class="flex gap-1">
+                <img src="assets/accounts.png" alt="accounts">
+                <p>Accounts</p>
+            </button>
+            <button class="flex gap-1">
+                <img src="assets/icons8-dispenser-24.png" alt="icons8-dispenser-24">
+                <p>Maintainance</p>
+            </button>
+        </div>
+        <div class="flex items-center gap-4 p-4 ">
+            <button><img src="assets/calendar.png" alt="calendar"></button>
+            <button><img src="assets/notification.png" alt="notification"></button>
+            <button><img src="assets/profile.png" alt="profile"></button>
+        </div>
+    </div>
+
+    <!-- 🔹 PAGE LAYOUT -->
+  <div class="flex">
+
+    <!-- ✅ SIDEBAR -->
+    <aside class="w-64 mt-5 ml-9 bg-[#202020] min-h-screen p-5 space-y-6 rounded-3xl relative">
+
+      <!-- active -->
+      <button class="flex items-center gap-3 bg-[#2A2A2A] px-4 py-2 rounded-lg w-full absolute right-[0%] top-[0%]">
+        <img src="assets/analytics.png" class="h-5 ml-2 ">
+        <p class="text-white">Analytics</p>
+      </button>
+
+      <!-- others -->
+      <div class="space-y-9  text-[#B0B0B0] mt-10 ">
+
+        <button class="flex items-center gap-3">
+          <img src="assets/students.png" class="h-5">
+          <p>Students</p>
+        </button>
+
+        <button class="flex items-center gap-3">
+          <img src="assets/complaints.png" class="h-5">
+          <p>Complaints</p>
+        </button>
+
+        <button class="flex items-center gap-3">
+          <img src="assets/stock.png" class="h-5">
+          <p>Stock</p>
+        </button>
+
+        <button class="flex items-center gap-3">
+          <img src="assets/users.png" class="h-5">
+          <p>Users</p>
+        </button>
+
+        <button class="flex items-center gap-3">
+          <img src="assets/meals.png" class="h-5">
+          <p>Meals</p>
+        </button>
+
+      </div>
+
+    </aside>
+
+    <!-- ✅ MAIN CONTENT -->
+    <main class="flex-1 p-6">
+      <div class="bg-[#434243] rounded-xl p-6 max-w-fit ">
+        <div class="flex items-center gap-1 text-white">
+            <p>Occupancy</p>
+            <img src="assets/share.png" alt="share">
+        </div>
+        <div class=" mt-3 flex gap-4">
+            <div class="rounded-2xl text-white bg-[#111111] p-4 *:">
+                <div class="flex items-center gap-1">
+                    <p>Hostel 1</p>
+                    <img src="assets/share.png" alt="share">
+                </div>
+                <div class="mt-5 ">
+                    <img src="assets/Ellipse-circle.png" alt="Ellipse-circle" class="relative">
+                    <img src="assets/Ellipse-half.png" alt="Ellipse-half" class="absolute bottom-[35%] w-46.5">
+                    <p class="text-[25px]    absolute bottom-[47%] left-[23%]  ">50%</p>
+                </div>
+            </div>
+
+            <div class="rounded-2xl text-white bg-[#111111] p-4 *:">
+                <div class="flex items-center gap-1">
+                    <p>Hostel 2</p>
+                    <img src="assets/share.png" alt="share">
+                </div>
+                <div class="mt-5 ">
+                    <img src="assets/Ellipse-circle.png" alt="Ellipse-circle" class="relative">
+                    <img src="assets/Ellipse-quater.png" alt="Ellipse-half" class="absolute bottom-[35%] w-46.5">
+                    <p class="text-[25px]    absolute bottom-[47%] left-[40%] ">75%</p>
+                </div>
+            </div>
+            <div class="rounded-2xl text-white bg-[#111111] p-4 *:">
+                <div class="flex items-center gap-1">
+                    <p>Hostel 1</p>
+                    <img src="assets/share.png" alt="share">
+                </div>
+                <div class="mt-5 ">
+                    <img src="assets/Ellipse-circle.png" alt="Ellipse-circle" class="relative">
+                    <img src="assets/Ellipse-purple.png" alt="Ellipse-half" class="absolute bottom-[31%]  w-46.5">
+                    <p class="text-[25px]    absolute bottom-[47%] left-[58%]">95%</p>
+                </div>
+            </div>
+        </div>
+      </div>
+
+      <div class="bg-[#434243] text-white p-6 mt-4 max-w-fit rounded-3xl">
+        <div>
+          <div class="flex items-center gap-1">
+            <p>Fees Collection</p>
+            <img src="assets/share.png" alt="share">
+          </div>
+        </div>
+
+        <div class="text-25 mt-4 h-60  flex gap-100">
+          <div>
+            <div>
+              <img src="" alt="" class="relative">
+              <img src="assets/e1.png" alt="e1" class="absolute bottom-[0%] left-[35%]    ">
+              <img src="assets/e2.png" alt="e2" class="absolute bottom-[0.2%] left-[25.5%]    ">
+              <img src="assets/e3.png" alt="e3" class="absolute bottom-[-15.7%] left-[25.5%]     ">
+              <p class=" text-red-500 absolute bottom-[0%] right-[0%]">50%</p>
+            </div>
+          </div>
+          <div>
+            <div class="flex gap-6 ">
+              <div class="bg-gray-800  p-3 h-22 w-40 rounded-2xl ">
+                <p>Expected</p>
+                <div class="flex items-center gap-9  ">
+                  <p>₹ 52,00,000</p>
+                  <img src="assets/share.png" alt="share">
+                </div>
+              </div>
+              <div class="bg-gray-800  p-3 h-22 w-40  rounded-2xl  ">
+                <p>Remaining</p>
+                <div class="text-amber-400 flex items-center gap-9  ">
+                  <p>₹ 52,00,000</p>
+                  <img src="assets/share.png" alt="share">
+                </div>
+              </div>
+            </div>
+            <div class=" mt-6 flex gap-6 ">
+              <div class="bg-gray-800  p-3 h-22 w-40  rounded-2xl ">
+                <p>Collected</p>
+                <div class="text-blue-500 flex items-center gap-9  ">
+                  <p>₹ 26,00,000</p>
+                  <img src="assets/share.png" alt="share">
+                </div>
+              </div>
+              <div class="bg-gray-800  p-3 h-22 w-40  rounded-2xl  ">
+                <p>Overdue</p>
+                <div class="text-purple-800 flex items-center gap-9  ">
+                  <p>₹ 10,40,000</p>
+                  <img src="assets/share.png" alt="share">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Complaints Card -->
+      <div class="max-w-[77.5%] mt-4   bg-[#202020] rounded-xl p-6 flex items-center justify-between gap-6">
+
+        <!-- left progress bar -->
+        <div class="flex overflow-hidden rounded-lg w-40 h-12">
+          <div class="bg-cyan-400 w-2/3"></div>
+          <div class="bg-yellow-400 w-1/3"></div>
+        </div>
+
+        <!-- stats -->
+        <div class="flex gap-4">
+
+          <!-- total -->
+          <div class="bg-[#111111] rounded-lg px-6 py-3 min-w-[150px]">
+            <p class="text-xs text-gray-400 flex items-center gap-1">
+              Total Complaints
+              <img src="assets/share.png" alt="" class="h-3">
+            </p>
+            <p class="text-white text-xl font-semibold">158</p>
+          </div>
+
+          <!-- resolved -->
+          <div class="bg-[#111111] rounded-lg px-6 py-3 min-w-[150px]">
+            <p class="text-xs text-gray-400 flex items-center gap-1">
+              Resolved
+              <img src="assets/share.png" alt="" class="h-3">
+            </p>
+            <p class="text-cyan-400 text-xl font-semibold">96</p>
+          </div>
+
+          <!-- open -->
+          <div class="bg-[#111111] rounded-lg px-6 py-3 min-w-[150px]">
+            <p class="text-xs text-gray-400 flex items-center gap-1">
+              Open
+              <img src="assets/share.png" alt="" class="h-3">
+            </p>
+            <p class="text-yellow-400 text-xl font-semibold">62</p>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- rightside -->
+    <div>
+      <div class="bg-[#434243] text-white p-4 mt-6 mr-9  rounded-3xl">
+        <div class="">
+          <div class="flex items-center gap-1">
+            <p>Student Update</p>
+            <img src="assets/share.png" alt="share">
+          </div>
+
+          <div>
+            <div class="bg-black flex gap-2 items-center p-4 mt-5 rounded-3xl w-80">
+              <img src="assets/passport.png" alt="passport">
+              <div>
+                <p>Ramakant Sharma</p>
+                <div class="flex items-center">
+                  <img src="assets/yellow ic.png" alt="green">
+                  <p>12:30</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-black flex gap-2 items-center p-4 mt-5 rounded-3xl w-80">
+              <img src="assets/passport.png" alt="passport">
+              <div>
+                <p>Ramakant Sharma</p>
+                <div class="flex items-center">
+                  <img src="assets/green ic.png" alt="green">
+                  <p>12:30</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-black flex gap-2 items-center p-4 mt-5 rounded-3xl w-80">
+              <img src="assets/passport.png" alt="passport">
+              <div>
+                <p>Ramakant Sharma</p>
+                <div class="flex items-center">
+                  <img src="assets/yellow ic.png" alt="green">
+                  <p>12:30</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-black flex gap-2 items-center p-4 mt-5 rounded-3xl w-80">
+              <img src="assets/passport.png" alt="passport">
+              <div>
+                <p>Ramakant Sharma</p>
+                <div class="flex items-center">
+                  <img src="assets/green ic.png" alt="green">
+                  <p>12:30</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-black flex gap-2 items-center p-4 mt-5 rounded-3xl w-80">
+              <img src="assets/passport.png" alt="passport">
+              <div>
+                <p>Ramakant Sharma</p>
+                <div class="flex items-center">
+                  <img src="assets/yellow ic.png" alt="green">
+                  <p>12:30</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-black flex gap-2 items-center p-4 mt-5 rounded-3xl w-80">
+              <img src="assets/passport.png" alt="passport">
+              <div>
+                <p>Ramakant Sharma</p>
+                <div class="flex items-center">
+                  <img src="assets/green ic.png" alt="green">
+                  <p>12:30</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-black flex gap-2 items-center p-4 mt-5 rounded-3xl w-80">
+              <img src="assets/passport.png" alt="passport">
+              <div>
+                <p>Ramakant Sharma</p>
+                <div class="flex items-center">
+                  <img src="assets/yellow ic.png" alt="green">
+                  <p>12:30</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="bg-[#434243] mt-4 rounded-3xl p-4 text-white mr-9">
+          <div class="flex justify-center">
+            <img src="assets/alert symbol.png" alt="alert">
+          </div>
+          <div class="text-center">
+            <p>Press only in case of <br>Emergency</p>
+          </div>
+          <button class="bg-red-600 w-40  mt-3 text-center p-3 rounded-2xl ml-20  ">EMERGENCY</button>
+        </div>
+      </div>
+    </div>   
+   
+    
+
+
+
+  </div>
+
+</body>
+
+</html>
