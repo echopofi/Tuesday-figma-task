@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>student-dashboard</title>
+</head>
+
+<body class="bg-black">
+    <!-- Navigation Bar -->
+    <nav class="bg-[#1a1a1a] flex justify-between items-center px-6 py-4">
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+            <img src="" alt="logo" class="w-8 h-8">
+            <span class="text-white font-bold text-xl">HMS</span>
+        </div>
+        
+        <!-- Menu Items -->
+        <div class="flex items-center gap-8">
+            <button class="text-gray-400 hover:text-white transition-colors">Dashboard</button>
+            <button class="text-gray-400 hover:text-white transition-colors">Rooms</button>
+            <button class="text-white font-medium">Attendance</button>
+            <button class="text-gray-400 hover:text-white transition-colors">Accounts</button>
+            <button class="text-gray-400 hover:text-white transition-colors">Maintenance</button>
+        </div>
+        
+        <!-- Right Icons -->
+        <div class="flex items-center gap-4">
+            <img src="" alt="calendar" class="w-6 h-6 cursor-pointer hover:opacity-80">
+            <img src="" alt="notification" class="w-6 h-6 cursor-pointer hover:opacity-80">
+            <img src="" alt="profile" class="w-8 h-8 cursor-pointer hover:opacity-80">
+        </div>
+    </nav>
+
+    <div class="flex">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-[#1a1a1a] min-h-screen p-6">
+            <div class="space-y-6">
+                <!-- Students Section -->
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Students</h3>
+                    <div class="space-y-2">
+                        <button class="flex items-center gap-3 text-white bg-[#2a2a2a] px-3 py-2 rounded-lg w-full">
+                            <img src="" alt="all-students" class="w-5 h-5">
+                            <span>All Students</span>
+                        </button>
+                        <button class="flex items-center gap-3 text-gray-400 hover:text-white transition-colors w-full px-3 py-2 rounded-lg hover:bg-[#2a2a2a]">
+                            <img src="" alt="add-student" class="w-5 h-5">
+                            <span>Add Student</span>
+                        </button>
+                        <button class="flex items-center gap-3 text-gray-400 hover:text-white transition-colors w-full px-3 py-2 rounded-lg hover:bg-[#2a2a2a]">
+                            <img src="" alt="import" class="w-5 h-5">
+                            <span>Import</span>
+                        </button>
+                        <button class="flex items-center gap-3 text-gray-400 hover:text-white transition-colors w-full px-3 py-2 rounded-lg hover:bg-[#2a2a2a]">
+                            <img src="" alt="export" class="w-5 h-5">
+                            <span>Export</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Filter Section -->
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Filter</h3>
+                    <div class="space-y-3">
+                        <div>
+                            <label class="text-gray-400 text-sm block mb-2">Department</label>
+                            <select class="w-full bg-[#2a2a2a] text-white px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option>All Departments</option>
+                                <option>Computer Science</option>
+                                <option>Engineering</option>
+                                <option>Business</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-gray-400 text-sm block mb-2">Year</label>
+                            <select class="w-full bg-[#2a2a2a] text-white px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option>All Years</option>
+                                <option>1st Year</option>
+                                <option>2nd Year</option>
+                                <option>3rd Year</option>
+                                <option>4th Year</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-gray-400 text-sm block mb-2">Status</label>
+                            <select class="w-full bg-[#2a2a2a] text-white px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option>All Status</option>
+                                <option>Active</option>
+                                <option>Inactive</option>
+                                <option>Graduated</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-6">
+            <!-- Search Bar -->
+            <div class="mb-6">
+                <div class="relative max-w-md">
+                    <input type="text" placeholder="Search students..." class="w-full bg-[#1a1a1a] text-white px-4 py-3 pl-10 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <img src="" alt="search" class="absolute left-3 top-3.5 w-4 h-4 opacity-60">
+                </div>
+            </div>
+
+            <!-- Statistics Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+                <div class="bg-[#1a1a1a] rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-400 text-sm">Total Students</span>
+                        <img src="" alt="total" class="w-4 h-4 opacity-60">
+                    </div>
+                    <p class="text-white text-2xl font-bold">1,234</p>
+                    <p class="text-green-400 text-sm mt-1">+12% from last month</p>
+                </div>
+                <div class="bg-[#1a1a1a] rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-400 text-sm">Active Students</span>
+                        <img src="" alt="active" class="w-4 h-4 opacity-60">
+                    </div>
+                    <p class="text-white text-2xl font-bold">1,156</p>
+                    <p class="text-green-400 text-sm mt-1">+8% from last month</p>
+                </div>
+                <div class="bg-[#1a1a1a] rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-400 text-sm">New Students</span>
+                        <img src="" alt="new" class="w-4 h-4 opacity-60">
+                    </div>
+                    <p class="text-white text-2xl font-bold">78</p>
+                    <p class="text-yellow-400 text-sm mt-1">+5% from last month</p>
+                </div>
+                <div class="bg-[#1a1a1a] rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-400 text-sm">Graduated</span>
+                        <img src="" alt="graduated" class="w-4 h-4 opacity-60">
+                    </div>
+                    <p class="text-white text-2xl font-bold">45</p>
+                    <p class="text-red-400 text-sm mt-1">-2% from last month</p>
+                </div>
+            </div>
+
+            <!-- Students Table -->
+            <div class="bg-[#1a1a1a] rounded-xl p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-white text-lg font-semibold">All Students</h3>
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition-colors">
+                        Add New Student
+                    </button>
+                </div>
+                
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead>
+                            <tr class="border-b border-gray-700">
+                                <th class="text-left text-gray-400 text-sm font-medium py-3 px-4">Student ID</th>
+                                <th class="text-left text-gray-400 text-sm font-medium py-3 px-4">Name</th>
+                                <th class="text-left text-gray-400 text-sm font-medium py-3 px-4">Department</th>
+                                <th class="text-left text-gray-400 text-sm font-medium py-3 px-4">Year</th>
+                                <th class="text-left text-gray-400 text-sm font-medium py-3 px-4">Status</th>
+                                <th class="text-left text-gray-400 text-sm font-medium py-3 px-4">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-gray-800 hover:bg-[#2a2a2a] transition-colors">
+                                <td class="text-white py-3 px-4">STU001</td>
+                                <td class="text-white py-3 px-4">
+                                    <div class="flex items-center gap-2">
+                                        <img src="" alt="avatar" class="w-8 h-8 rounded-full">
+                                        <span>John Doe</span>
+                                    </div>
+                                </td>
+                                <td class="text-gray-300 py-3 px-4">Computer Science</td>
+                                <td class="text-gray-300 py-3 px-4">3rd Year</td>
+                                <td class="py-3 px-4">
+                                    <span class="bg-green-900/30 text-green-400 px-2 py-1 rounded-full text-xs">Active</span>
+                                </td>
+                                <td class="py-3 px-4">
+                                    <div class="flex gap-2">
+                                        <button class="text-blue-400 hover:text-blue-300">
+                                            <img src="" alt="edit" class="w-4 h-4">
+                                        </button>
+                                        <button class="text-red-400 hover:text-red-300">
+                                            <img src="" alt="delete" class="w-4 h-4">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="border-b border-gray-800 hover:bg-[#2a2a2a] transition-colors">
+                                <td class="text-white py-3 px-4">STU002</td>
+                                <td class="text-white py-3 px-4">
+                                    <div class="flex items-center gap-2">
+                                        <img src="" alt="avatar" class="w-8 h-8 rounded-full">
+                                        <span>Jane Smith</span>
+                                    </div>
+                                </td>
+                                <td class="text-gray-300 py-3 px-4">Engineering</td>
+                                <td class="text-gray-300 py-3 px-4">2nd Year</td>
+                                <td class="py-3 px-4">
+                                    <span class="bg-green-900/30 text-green-400 px-2 py-1 rounded-full text-xs">Active</span>
+                                </td>
+                                <td class="py-3 px-4">
+                                    <div class="flex gap-2">
+                                        <button class="text-blue-400 hover:text-blue-300">
+                                            <img src="" alt="edit" class="w-4 h-4">
+                                        </button>
+                                        <button class="text-red-400 hover:text-red-300">
+                                            <img src="" alt="delete" class="w-4 h-4">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="border-b border-gray-800 hover:bg-[#2a2a2a] transition-colors">
+                                <td class="text-white py-3 px-4">STU003</td>
+                                <td class="text-white py-3 px-4">
+                                    <div class="flex items-center gap-2">
+                                        <img src="" alt="avatar" class="w-8 h-8 rounded-full">
+                                        <span>Mike Johnson</span>
+                                    </div>
+                                </td>
+                                <td class="text-gray-300 py-3 px-4">Business</td>
+                                <td class="text-gray-300 py-3 px-4">4th Year</td>
+                                <td class="py-3 px-4">
+                                    <span class="bg-yellow-900/30 text-yellow-400 px-2 py-1 rounded-full text-xs">Inactive</span>
+                                </td>
+                                <td class="py-3 px-4">
+                                    <div class="flex gap-2">
+                                        <button class="text-blue-400 hover:text-blue-300">
+                                            <img src="" alt="edit" class="w-4 h-4">
+                                        </button>
+                                        <button class="text-red-400 hover:text-red-300">
+                                            <img src="" alt="delete" class="w-4 h-4">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

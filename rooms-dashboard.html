@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>rooms-dashboard</title>
+</head>
+
+<body class="bg-black">
+    <!-- Navigation Bar -->
+    <nav class="bg-[#1a1a1a] flex justify-between items-center px-6 py-4">
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+            <img src="" alt="logo" class="w-8 h-8">
+            <span class="text-white font-bold text-xl">HMS</span>
+        </div>
+        
+        <!-- Menu Items -->
+        <div class="flex items-center gap-8">
+            <button class="text-gray-400 hover:text-white transition-colors">Dashboard</button>
+            <button class="text-white font-medium">Rooms</button>
+            <button class="text-gray-400 hover:text-white transition-colors">Attendance</button>
+            <button class="text-gray-400 hover:text-white transition-colors">Accounts</button>
+            <button class="text-gray-400 hover:text-white transition-colors">Maintenance</button>
+        </div>
+        
+        <!-- Right Icons -->
+        <div class="flex items-center gap-4">
+            <img src="" alt="calendar" class="w-6 h-6 cursor-pointer hover:opacity-80">
+            <img src="" alt="notification" class="w-6 h-6 cursor-pointer hover:opacity-80">
+            <img src="" alt="profile" class="w-8 h-8 cursor-pointer hover:opacity-80">
+        </div>
+    </nav>
+
+    <div class="flex">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-[#1a1a1a] min-h-screen p-6">
+            <div class="space-y-6">
+                <!-- Rooms Section -->
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Rooms</h3>
+                    <div class="space-y-2">
+                        <button class="flex items-center gap-3 text-white bg-[#2a2a2a] px-3 py-2 rounded-lg w-full">
+                            <img src="" alt="all-rooms" class="w-5 h-5">
+                            <span>All Rooms</span>
+                        </button>
+                        <button class="flex items-center gap-3 text-gray-400 hover:text-white transition-colors w-full px-3 py-2 rounded-lg hover:bg-[#2a2a2a]">
+                            <img src="" alt="available" class="w-5 h-5">
+                            <span>Available</span>
+                        </button>
+                        <button class="flex items-center gap-3 text-gray-400 hover:text-white transition-colors w-full px-3 py-2 rounded-lg hover:bg-[#2a2a2a]">
+                            <img src="" alt="occupied" class="w-5 h-5">
+                            <span>Occupied</span>
+                        </button>
+                        <button class="flex items-center gap-3 text-gray-400 hover:text-white transition-colors w-full px-3 py-2 rounded-lg hover:bg-[#2a2a2a]">
+                            <img src="" alt="maintenance" class="w-5 h-5">
+                            <span>Maintenance</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Filter Section -->
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Filter</h3>
+                    <div class="space-y-3">
+                        <div>
+                            <label class="text-gray-400 text-sm block mb-2">Hostel</label>
+                            <select class="w-full bg-[#2a2a2a] text-white px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option>All Hostels</option>
+                                <option>Hostel 1</option>
+                                <option>Hostel 2</option>
+                                <option>Hostel 3</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-gray-400 text-sm block mb-2">Floor</label>
+                            <select class="w-full bg-[#2a2a2a] text-white px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option>All Floors</option>
+                                <option>Ground Floor</option>
+                                <option>1st Floor</option>
+                                <option>2nd Floor</option>
+                                <option>3rd Floor</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-gray-400 text-sm block mb-2">Room Type</label>
+                            <select class="w-full bg-[#2a2a2a] text-white px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option>All Types</option>
+                                <option>Single</option>
+                                <option>Double</option>
+                                <option>Triple</option>
+                                <option>Quad</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-6">
+            <!-- Search Bar -->
+            <div class="mb-6">
+                <div class="relative max-w-md">
+                    <input type="text" placeholder="Search rooms..." class="w-full bg-[#1a1a1a] text-white px-4 py-3 pl-10 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <img src="" alt="search" class="absolute left-3 top-3.5 w-4 h-4 opacity-60">
+                </div>
+            </div>
+
+            <!-- Statistics Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+                <div class="bg-[#1a1a1a] rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-400 text-sm">Total Rooms</span>
+                        <img src="" alt="total" class="w-4 h-4 opacity-60">
+                    </div>
+                    <p class="text-white text-2xl font-bold">300</p>
+                    <p class="text-gray-400 text-sm mt-1">Across 3 hostels</p>
+                </div>
+                <div class="bg-[#1a1a1a] rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-400 text-sm">Available</span>
+                        <img src="" alt="available" class="w-4 h-4 opacity-60">
+                    </div>
+                    <p class="text-green-400 text-2xl font-bold">89</p>
+                    <p class="text-green-400 text-sm mt-1">29.7% available</p>
+                </div>
+                <div class="bg-[#1a1a1a] rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-400 text-sm">Occupied</span>
+                        <img src="" alt="occupied" class="w-4 h-4 opacity-60">
+                    </div>
+                    <p class="text-blue-400 text-2xl font-bold">211</p>
+                    <p class="text-blue-400 text-sm mt-1">70.3% occupied</p>
+                </div>
+                <div class="bg-[#1a1a1a] rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-400 text-sm">Maintenance</span>
+                        <img src="" alt="maintenance" class="w-4 h-4 opacity-60">
+                    </div>
+                    <p class="text-yellow-400 text-2xl font-bold">12</p>
+                    <p class="text-yellow-400 text-sm mt-1">4% under maintenance</p>
+                </div>
+            </div>
+
+            <!-- Rooms Grid -->
+            <div class="bg-[#1a1a1a] rounded-xl p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-white text-lg font-semibold">Room Overview</h3>
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition-colors">
+                        Add New Room
+                    </button>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                    <!-- Room 1 - Available -->
+                    <div class="bg-[#0a0a0a] rounded-lg p-4 border border-gray-800 hover:border-green-500 transition-colors cursor-pointer">
+                        <div class="flex justify-between items-start mb-3">
+                            <div>
+                                <h4 class="text-white font-semibold">Room 101</h4>
+                                <p class="text-gray-400 text-sm">Hostel 1 • Ground Floor</p>
+                            </div>
+                            <span class="bg-green-900/30 text-green-400 px-2 py-1 rounded-full text-xs">Available</span>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Type:</span>
+                                <span class="text-white">Double</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Capacity:</span>
+                                <span class="text-white">2</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Occupied:</span>
+                                <span class="text-white">0</span>
+                            </div>
+                        </div>
+                        <div class="mt-3 pt-3 border-t border-gray-800 flex gap-2">
+                            <button class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-1 rounded text-sm transition-colors">
+                                Assign
+                            </button>
+                            <button class="flex-1 bg-gray-700 hover:bg-gray-600 text-white py-1 rounded text-sm transition-colors">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Room 2 - Occupied -->
+                    <div class="bg-[#0a0a0a] rounded-lg p-4 border border-gray-800 hover:border-blue-500 transition-colors cursor-pointer">
+                        <div class="flex justify-between items-start mb-3">
+                            <div>
+                                <h4 class="text-white font-semibold">Room 102</h4>
+                                <p class="text-gray-400 text-sm">Hostel 1 • Ground Floor</p>
+                            </div>
+                            <span class="bg-blue-900/30 text-blue-400 px-2 py-1 rounded-full text-xs">Occupied</span>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Type:</span>
+                                <span class="text-white">Double</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Capacity:</span>
+                                <span class="text-white">2</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Occupied:</span>
+                                <span class="text-white">2</span>
+                            </div>
+                        </div>
+                        <div class="mt-3 pt-3 border-t border-gray-800">
+                            <div class="flex -space-x-2 mb-2">
+                                <img src="" alt="student1" class="w-6 h-6 rounded-full border border-gray-800">
+                                <img src="" alt="student2" class="w-6 h-6 rounded-full border border-gray-800">
+                            </div>
+                            <button class="w-full bg-gray-700 hover:bg-gray-600 text-white py-1 rounded text-sm transition-colors">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Room 3 - Maintenance -->
+                    <div class="bg-[#0a0a0a] rounded-lg p-4 border border-gray-800 hover:border-yellow-500 transition-colors cursor-pointer">
+                        <div class="flex justify-between items-start mb-3">
+                            <div>
+                                <h4 class="text-white font-semibold">Room 103</h4>
+                                <p class="text-gray-400 text-sm">Hostel 1 • Ground Floor</p>
+                            </div>
+                            <span class="bg-yellow-900/30 text-yellow-400 px-2 py-1 rounded-full text-xs">Maintenance</span>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Type:</span>
+                                <span class="text-white">Single</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Capacity:</span>
+                                <span class="text-white">1</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Issue:</span>
+                                <span class="text-yellow-400">AC Repair</span>
+                            </div>
+                        </div>
+                        <div class="mt-3 pt-3 border-t border-gray-800">
+                            <button class="w-full bg-yellow-600 hover:bg-yellow-700 text-white py-1 rounded text-sm transition-colors">
+                                View Maintenance
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Room 4 - Available -->
+                    <div class="bg-[#0a0a0a] rounded-lg p-4 border border-gray-800 hover:border-green-500 transition-colors cursor-pointer">
+                        <div class="flex justify-between items-start mb-3">
+                            <div>
+                                <h4 class="text-white font-semibold">Room 104</h4>
+                                <p class="text-gray-400 text-sm">Hostel 1 • Ground Floor</p>
+                            </div>
+                            <span class="bg-green-900/30 text-green-400 px-2 py-1 rounded-full text-xs">Available</span>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Type:</span>
+                                <span class="text-white">Triple</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Capacity:</span>
+                                <span class="text-white">3</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Occupied:</span>
+                                <span class="text-white">0</span>
+                            </div>
+                        </div>
+                        <div class="mt-3 pt-3 border-t border-gray-800 flex gap-2">
+                            <button class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-1 rounded text-sm transition-colors">
+                                Assign
+                            </button>
+                            <button class="flex-1 bg-gray-700 hover:bg-gray-600 text-white py-1 rounded text-sm transition-colors">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Room 5 - Occupied -->
+                    <div class="bg-[#0a0a0a] rounded-lg p-4 border border-gray-800 hover:border-blue-500 transition-colors cursor-pointer">
+                        <div class="flex justify-between items-start mb-3">
+                            <div>
+                                <h4 class="text-white font-semibold">Room 105</h4>
+                                <p class="text-gray-400 text-sm">Hostel 1 • Ground Floor</p>
+                            </div>
+                            <span class="bg-blue-900/30 text-blue-400 px-2 py-1 rounded-full text-xs">Occupied</span>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Type:</span>
+                                <span class="text-white">Single</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Capacity:</span>
+                                <span class="text-white">1</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Occupied:</span>
+                                <span class="text-white">1</span>
+                            </div>
+                        </div>
+                        <div class="mt-3 pt-3 border-t border-gray-800">
+                            <div class="flex mb-2">
+                                <img src="" alt="student1" class="w-6 h-6 rounded-full border border-gray-800">
+                            </div>
+                            <button class="w-full bg-gray-700 hover:bg-gray-600 text-white py-1 rounded text-sm transition-colors">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Room 6 - Available -->
+                    <div class="bg-[#0a0a0a] rounded-lg p-4 border border-gray-800 hover:border-green-500 transition-colors cursor-pointer">
+                        <div class="flex justify-between items-start mb-3">
+                            <div>
+                                <h4 class="text-white font-semibold">Room 201</h4>
+                                <p class="text-gray-400 text-sm">Hostel 1 • 1st Floor</p>
+                            </div>
+                            <span class="bg-green-900/30 text-green-400 px-2 py-1 rounded-full text-xs">Available</span>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Type:</span>
+                                <span class="text-white">Quad</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Capacity:</span>
+                                <span class="text-white">4</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Occupied:</span>
+                                <span class="text-white">0</span>
+                            </div>
+                        </div>
+                        <div class="mt-3 pt-3 border-t border-gray-800 flex gap-2">
+                            <button class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-1 rounded text-sm transition-colors">
+                                Assign
+                            </button>
+                            <button class="flex-1 bg-gray-700 hover:bg-gray-600 text-white py-1 rounded text-sm transition-colors">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

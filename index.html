@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>hostel-dashboard</title>
+</head>
+
+<body class="bg-black">
+    <!-- Navigation Bar -->
+    <nav class="bg-[#1a1a1a] flex justify-between items-center px-6 py-4">
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+            <img src="" alt="logo" class="w-8 h-8">
+            <span class="text-white font-bold text-xl">HMS</span>
+        </div>
+        
+        <!-- Menu Items -->
+        <div class="flex items-center gap-8">
+            <button class="text-gray-400 hover:text-white transition-colors">Dashboard</button>
+            <button class="text-white font-medium">Rooms</button>
+            <button class="text-gray-400 hover:text-white transition-colors">Attendance</button>
+            <button class="text-gray-400 hover:text-white transition-colors">Accounts</button>
+            <button class="text-gray-400 hover:text-white transition-colors">Maintenance</button>
+        </div>
+        
+        <!-- Right Icons -->
+        <div class="flex items-center gap-4">
+            <img src="" alt="calendar" class="w-6 h-6 cursor-pointer hover:opacity-80">
+            <img src="" alt="notification" class="w-6 h-6 cursor-pointer hover:opacity-80">
+            <img src="" alt="profile" class="w-8 h-8 cursor-pointer hover:opacity-80">
+        </div>
+    </nav>
+
+    <div class="flex">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-[#1a1a1a] min-h-screen p-6">
+            <div class="space-y-6">
+                <!-- Occupancy Section -->
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Occupancy</h3>
+                    <div class="space-y-2">
+                        <button class="flex items-center gap-3 text-gray-400 hover:text-white transition-colors w-full px-3 py-2 rounded-lg hover:bg-[#2a2a2a]">
+                            <img src="" alt="hostels" class="w-5 h-5">
+                            <span>Hostels</span>
+                        </button>
+                        <button class="flex items-center gap-3 text-white bg-[#2a2a2a] px-3 py-2 rounded-lg w-full">
+                            <img src="" alt="rooms" class="w-5 h-5">
+                            <span>Rooms</span>
+                        </button>
+                        <button class="flex items-center gap-3 text-gray-400 hover:text-white transition-colors w-full px-3 py-2 rounded-lg hover:bg-[#2a2a2a]">
+                            <img src="" alt="assigned" class="w-5 h-5">
+                            <span>Assigned</span>
+                        </button>
+                        <button class="flex items-center gap-3 text-gray-400 hover:text-white transition-colors w-full px-3 py-2 rounded-lg hover:bg-[#2a2a2a]">
+                            <img src="" alt="furniture" class="w-5 h-5">
+                            <span>Furniture</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-6">
+            <!-- Search Bar -->
+            <div class="mb-6">
+                <div class="relative max-w-md">
+                    <input type="text" placeholder="Search..." class="w-full bg-[#1a1a1a] text-white px-4 py-3 pl-10 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <img src="" alt="search" class="absolute left-3 top-3.5 w-4 h-4 opacity-60">
+                </div>
+            </div>
+
+            <!-- Hostel Cards Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Hostel 1 Card -->
+                <div class="bg-[#1a1a1a] rounded-xl p-6">
+                    <div class="flex justify-between items-center mb-6">
+                        <h3 class="text-white text-lg font-semibold">Hostel 1</h3>
+                        <img src="" alt="share" class="w-4 h-4 opacity-60 cursor-pointer">
+                    </div>
+                    
+                    <!-- Occupancy Circle -->
+                    <div class="flex justify-center mb-6">
+                        <div class="relative w-32 h-32">
+                            <svg class="w-32 h-32 transform -rotate-90">
+                                <circle cx="64" cy="64" r="56" stroke="#374151" stroke-width="12" fill="none"/>
+                                <circle cx="64" cy="64" r="56" stroke="#3B82F6" stroke-width="12" fill="none" 
+                                        stroke-dasharray="351.86" stroke-dashoffset="175.93" stroke-linecap="round"/>
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <span class="text-white text-2xl font-bold">50%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stats Grid -->
+                    <div class="grid grid-cols-2 gap-3 mb-4">
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <div class="flex items-center gap-2 mb-1">
+                                <img src="" alt="rooms" class="w-4 h-4 opacity-60">
+                                <span class="text-gray-400 text-xs">Total Rooms</span>
+                            </div>
+                            <p class="text-white font-semibold">120</p>
+                        </div>
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <div class="flex items-center gap-2 mb-1">
+                                <img src="" alt="occupied" class="w-4 h-4 opacity-60">
+                                <span class="text-gray-400 text-xs">Occupied</span>
+                            </div>
+                            <p class="text-white font-semibold">60</p>
+                        </div>
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <div class="flex items-center gap-2 mb-1">
+                                <img src="" alt="floors" class="w-4 h-4 opacity-60">
+                                <span class="text-gray-400 text-xs">Floors</span>
+                            </div>
+                            <p class="text-white font-semibold">3</p>
+                        </div>
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <span class="text-gray-400 text-xs">Students</span>
+                            <p class="text-white font-semibold">180</p>
+                        </div>
+                    </div>
+
+                    <!-- Student Status -->
+                    <div class="grid grid-cols-2 gap-3 mb-4">
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <span class="text-green-400 text-xs">In Hostel</span>
+                            <p class="text-white font-semibold">150</p>
+                        </div>
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <span class="text-yellow-400 text-xs">Outside Hostel</span>
+                            <p class="text-white font-semibold">30</p>
+                        </div>
+                    </div>
+
+                    <!-- Furniture Section -->
+                    <div class="bg-[#0a0a0a] rounded-lg p-3">
+                        <h4 class="text-gray-400 text-xs mb-3">Furniture</h4>
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <img src="" alt="fan" class="w-4 h-4 opacity-60">
+                                    <span class="text-gray-300 text-sm">Ceiling Fan</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-white text-sm">120</span>
+                                    <img src="" alt="arrow" class="w-3 h-3 opacity-60">
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <img src="" alt="table" class="w-4 h-4 opacity-60">
+                                    <span class="text-gray-300 text-sm">Center Table</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-white text-sm">60</span>
+                                    <img src="" alt="arrow" class="w-3 h-3 opacity-60">
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <img src="" alt="chair" class="w-4 h-4 opacity-60">
+                                    <span class="text-gray-300 text-sm">Chairs</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-white text-sm">240</span>
+                                    <img src="" alt="arrow" class="w-3 h-3 opacity-60">
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <img src="" alt="fridge" class="w-4 h-4 opacity-60">
+                                    <span class="text-gray-300 text-sm">Refrigerator</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-white text-sm">30</span>
+                                    <img src="" alt="arrow" class="w-3 h-3 opacity-60">
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <img src="" alt="kettle" class="w-4 h-4 opacity-60">
+                                    <span class="text-gray-300 text-sm">Kettle</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-white text-sm">15</span>
+                                    <img src="" alt="arrow" class="w-3 h-3 opacity-60">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hostel 2 Card -->
+                <div class="bg-[#1a1a1a] rounded-xl p-6">
+                    <div class="flex justify-between items-center mb-6">
+                        <h3 class="text-white text-lg font-semibold">Hostel 2</h3>
+                        <img src="" alt="share" class="w-4 h-4 opacity-60 cursor-pointer">
+                    </div>
+                    
+                    <!-- Occupancy Circle -->
+                    <div class="flex justify-center mb-6">
+                        <div class="relative w-32 h-32">
+                            <svg class="w-32 h-32 transform -rotate-90">
+                                <circle cx="64" cy="64" r="56" stroke="#374151" stroke-width="12" fill="none"/>
+                                <circle cx="64" cy="64" r="56" stroke="#EAB308" stroke-width="12" fill="none" 
+                                        stroke-dasharray="351.86" stroke-dashoffset="87.97" stroke-linecap="round"/>
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <span class="text-white text-2xl font-bold">75%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stats Grid -->
+                    <div class="grid grid-cols-2 gap-3 mb-4">
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <div class="flex items-center gap-2 mb-1">
+                                <img src="" alt="rooms" class="w-4 h-4 opacity-60">
+                                <span class="text-gray-400 text-xs">Total Rooms</span>
+                            </div>
+                            <p class="text-white font-semibold">100</p>
+                        </div>
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <div class="flex items-center gap-2 mb-1">
+                                <img src="" alt="occupied" class="w-4 h-4 opacity-60">
+                                <span class="text-gray-400 text-xs">Occupied</span>
+                            </div>
+                            <p class="text-white font-semibold">75</p>
+                        </div>
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <div class="flex items-center gap-2 mb-1">
+                                <img src="" alt="floors" class="w-4 h-4 opacity-60">
+                                <span class="text-gray-400 text-xs">Floors</span>
+                            </div>
+                            <p class="text-white font-semibold">2</p>
+                        </div>
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <span class="text-gray-400 text-xs">Students</span>
+                            <p class="text-white font-semibold">150</p>
+                        </div>
+                    </div>
+
+                    <!-- Student Status -->
+                    <div class="grid grid-cols-2 gap-3 mb-4">
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <span class="text-green-400 text-xs">In Hostel</span>
+                            <p class="text-white font-semibold">120</p>
+                        </div>
+                        <div class="bg-[#0a0a0a] rounded-lg p-3">
+                            <span class="text-yellow-400 text-xs">Outside Hostel</span>
+                            <p class="text-white font-semibold">30</p>
+                        </div>
+                    </div>
+
+                    <!-- Furniture Section -->
+                    <div class="bg-[#0a0a0a] rounded-lg p-3">
+                        <h4 class="text-gray-400 text-xs mb-3">Furniture</h4>
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <img src="" alt="fan" class="w-4 h-4 opacity-60">
+                                    <span class="text-gray-300 text-sm">Ceiling Fan</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-white text-sm">100</span>
+                                    <img src="" alt="arrow" class="w-3 h-3 opacity-60">
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <img src="" alt="table" class="w-4 h-4 opacity-60">
+                                    <span class="text-gray-300 text-sm">Center Table</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-white text-sm">50</span>
+                                    <img src="" alt="arrow" class="w-3 h-3 opacity-60">
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <img src="" alt="chair" class="w-4 h-4 opacity-60">
+                                    <span class="text-gray-300 text-sm">Chairs</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-white text-sm">200</span>
+                                    <img src="" alt="arrow" class="w-3 h-3 opacity-60">
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <img src="" alt="fridge" class="w-4 h-4 opacity-60">
+                                    <span class="text-gray-300 text-sm">Refrigerator</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-white text-sm">25</span>
+                                    <img src="" alt="arrow" class="w-3 h-3 opacity-60">
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <img src="" alt="kettle" class="w-4 h-4 opacity-60">
+                                    <span class="text-gray-300 text-sm">Kettle</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-white text-sm">12</span>
+                                    <img src="" alt="arrow" class="w-3 h-3 opacity-60">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+            </div>
+        </main>
+    </div>
+</body>
+</html>
